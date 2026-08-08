@@ -54,7 +54,7 @@ else
 end
 
 
-# Smooth argmax function comptible with autodiff.
+# Smooth argmax function compatible with autodiff.
 function smooth_argmax(grid, values; τ = 2.0)
 
     T = eltype(values)
