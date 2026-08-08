@@ -1,0 +1,3 @@
+Prescriptions dataset downloaded from: https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers/medicare-part-d-prescribers-by-provider-and-drug/data
+
+Physician NPPES file to link physicians to prescriptions and detailing: https://download.cms.gov/nppes/NPI_Files.html
